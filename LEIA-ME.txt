@@ -1,0 +1,10 @@
+RAT 2026 - DBIOTEC / ICS / UFBA
+
+Extraia todos os arquivos do ZIP para uma mesma pasta.
+Abra index.htm no navegador. Mantenha a pasta static junto dele.
+
+index.html tambem esta incluido para hospedagem no GitHub Pages.
+Os registros ficam no navegador. Exporte JSON regularmente e envie o arquivo por e-mail ao departamento.
+Consulta DOI exige internet.
+
+Este pacote contem somente a aplicacao estatica e suas instrucoes, sem bancos, senhas de demonstracao ou relatorios preenchidos.
